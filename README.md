@@ -2,6 +2,17 @@
 
 Set up your Wacom tablet and change its drawing shortcut on your Mac.
 
+## Will this work with my tablet?
+
+Tablet Companion supports the **Wacom Intuos BT S** on Apple Silicon Macs
+running macOS 26 or later. The [tested driver](#supported-tablet) is
+6.4.14-1. The app edits Wacom’s settings, so you still need the driver.
+
+To hide the labels that appear when you press a button, follow
+[Set up](#set-up) and choose **Hide Wacom button overlay**. Changing a
+shortcut affects all apps and briefly restarts the driver. Use **Restore
+prior assignment** to recover the original shortcut.
+
 ## Install
 
 Requires macOS 26 or newer and an Apple Silicon Mac. For the supported signed and notarized distribution, download the latest **Tablet Companion** ZIP from [GitHub Releases](https://github.com/btuckerc/tablet-companion/releases), unzip it, move **Tablet Companion.app** to your **Applications** folder, and open it. The release is distributed directly by GitHub, not through the Mac App Store; no developer certificate or xattr bypass is required.
